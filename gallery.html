@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | HEMS</title>
+<meta name="description" content="Explore the HEMS laboratory, equipment, and field testing gallery.">
+<link rel="icon" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="gallery-page">
+  <div class="wrap">
+    <div class="head c"><h1 id="gallery-title">Gallery</h1></div>
+    <div class="gallery gallery-full" aria-label="HEMS laboratory and field work photos">
+      <button type="button" data-lightbox="assets/lab-bench.webp" data-alt="HEMS laboratory bench with glassware and reagents"><img src="assets/lab-bench.webp" alt="HEMS laboratory bench with glassware and reagents" loading="lazy" width="500" height="334"></button>
+      <button type="button" data-lightbox="assets/scientist.webp" data-alt="HEMS scientist carrying out a titration in the laboratory"><img src="assets/scientist.webp" alt="HEMS scientist carrying out a titration in the laboratory" loading="lazy" width="360" height="540"></button>
+      <button type="button" data-lightbox="assets/rotary-shaker.webp" data-alt="PSI rotary shaker used for mineral sample preparation"><img src="assets/rotary-shaker.webp" alt="PSI rotary shaker used for mineral sample preparation" loading="lazy" width="500" height="334"></button>
+      <button type="button" data-lightbox="assets/field-sampler.webp" data-alt="Ambient air sampler installed at a mining site"><img src="assets/field-sampler.webp" alt="Ambient air sampler installed at a mining site" loading="lazy" width="375" height="500"></button>
+    </div>
+    <div class="gallery-return"><a class="btn btn-line" href="index.html#home">Back to Website</a></div>
+  </div>
+</main>
+<dialog id="lightbox" aria-label="Image preview"><button type="button" class="x" data-close aria-label="Close">&times;</button><img alt=""></dialog>
+<script src="js/gallery.js"></script>
+</body>
+</html>
