@@ -48,7 +48,6 @@ h3{font-size:1.2rem;margin-bottom:6px}
 
 /* hero */
 .hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,var(--lav),#fff);padding:calc(var(--hdr) + 56px) 0 120px}
-.hero::before{content:"";position:absolute;inset:-4px;z-index:0;background:radial-gradient(700px 480px at 100% 0,rgba(232,220,248,.75),transparent 70%),linear-gradient(90deg,rgba(244,238,251,.72),rgba(255,255,255,.68)),url("../assets/hero-laboratory-bg.jpg") center top/cover no-repeat;filter:blur(2px);transform:scale(1.01)}
 .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr;align-items:center}
 .hero-copy{width:min(100%,980px);margin:0 auto;text-align:center;animation:rise .8s both}@keyframes rise{from{opacity:0;transform:translateY(22px)}}
 .hero .lead{max-width:48rem;margin:22px auto 28px}.hero .cta-row{justify-content:center}
