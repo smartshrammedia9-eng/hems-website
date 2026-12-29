@@ -203,7 +203,7 @@ dialog::backdrop{background:rgba(21,10,40,.75);backdrop-filter:blur(4px)}
 .eyebrow{display:block;color:var(--mag);font:700 .88rem/1.4 var(--body);letter-spacing:.07em;text-transform:uppercase;margin-bottom:14px}
 .about-overview-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:64px;align-items:center}
 .about-copy h2{max-width:20ch;margin-bottom:22px}
-.about-copy p,.who-copy p,.about-client-copy p{color:var(--mut)}
+.about-copy p,.who-copy p,.about-client-copy p{color:var(--mut)}.about-copy p{text-align:justify}
 .about-copy p+p,.who-copy p+p,.about-client-copy p+p{margin-top:1rem}
 .experience-card{background:linear-gradient(145deg,#fff,#fbf8ff);border:1px solid var(--line);border-radius:28px;padding:36px;position:relative;overflow:hidden;box-shadow:0 25px 50px -38px rgba(74,33,131,.65)}
 .experience-card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--vio),var(--mag))}
