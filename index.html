@@ -10,6 +10,38 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700&display=swap">
 <link rel="stylesheet" href="css/styles.css">
+<style>
+#home {
+  background: linear-gradient(135deg, #faf8fe 0%, #ffffff 58%, #f4eefb 100%);
+}
+#home::before {
+  content: none;
+}
+#home::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: calc(50% + var(--hdr) / 2);
+  left: 50%;
+  width: min(84vw, 520px);
+  aspect-ratio: 1170 / 960;
+  transform: translate(-50%, -50%);
+  /* Crop to the icon at the left of the full logo. */
+  background: url("assets/logo.webp") left 88% / 231.45% auto no-repeat;
+  opacity: .10;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #home::after {
+    animation: logoZoomIn 4s ease-out;
+  }
+  @keyframes logoZoomIn {
+    from { transform:translate(-50%,-50%) scale(.8) }
+    to { transform:translate(-50%,-50%) scale(1) }
+  }
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
