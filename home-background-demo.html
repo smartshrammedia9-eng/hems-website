@@ -16,38 +16,22 @@
   background: linear-gradient(135deg, #faf8fe 0%, #ffffff 58%, #f4eefb 100%);
 }
 #home::before {
-  background:
-    radial-gradient(760px 520px at 94% 0%, rgba(232, 220, 248, .58), transparent 72%),
-    linear-gradient(90deg, rgba(247, 244, 252, .94), rgba(255, 255, 255, .88)),
-    url("assets/hero-laboratory-bg.jpg") center top / cover no-repeat;
-  filter: blur(1.5px);
+  content: none;
 }
 #home::after {
   content: "";
   position: absolute;
   z-index: 0;
-  top: 52%;
-  right: max(calc((100vw - 1200px) / 2), 24px);
-  width: min(30vw, 340px);
-  height: 360px;
-  transform: translateY(-50%);
-  background-image: url("assets/logo.webp");
-  background-repeat: no-repeat;
-  background-position: left center;
-  background-size: auto 360px;
-  opacity: .14;
+  top: calc(50% + var(--hdr) / 2);
+  left: 50%;
+  width: min(84vw, 520px);
+  aspect-ratio: 1170 / 960;
+  transform: translate(-50%, -50%);
+  /* Crop to the icon at the left of the full logo. */
+  background: url("assets/logo.webp") left 88% / 231.45% auto no-repeat;
+  opacity: .10;
   mix-blend-mode: multiply;
   pointer-events: none;
-}
-@media (max-width: 760px) {
-  #home::after {
-    top: 49%;
-    right: 12px;
-    width: min(46vw, 230px);
-    height: 250px;
-    background-size: auto 250px;
-    opacity: .11;
-  }
 }
 </style>
 </head>
