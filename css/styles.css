@@ -258,9 +258,9 @@ dialog::backdrop{background:rgba(21,10,40,.75);backdrop-filter:blur(4px)}
 .service-note{padding:30px;background:var(--lav);border:1px solid var(--line);border-radius:24px}
 .service-note-icon{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:18px;background:#fff;color:var(--vio);margin-bottom:18px}
 .service-note-icon svg{width:30px;height:30px}.service-note h3{margin-bottom:10px}.service-note p{color:var(--mut);font-size:.96rem}
-.mineral-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:none;margin:0}
-.mineral-list li{display:grid;place-items:center;min-height:88px;padding:18px 22px;background:#fff;border:1px solid var(--line);border-radius:18px;text-align:center;font-weight:600;font-size:.92rem;line-height:1.45}
-.mineral-list li span{min-width:0}
+.mineral-list{list-style:none;padding:0;display:grid;grid-template-columns:1fr;gap:12px;max-width:900px;margin-inline:0 auto}
+.mineral-list li{display:flex;align-items:center;min-height:68px;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:18px;text-align:left;font-weight:600;font-size:.92rem;line-height:1.45}
+.mineral-list li span{min-width:0;white-space:normal}
 .service-benefit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .service-benefit{padding:26px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 34px -30px rgba(74,33,131,.38)}
 .benefit-icon{display:flex;align-items:center;justify-content:center;width:48px;height:48px;margin-bottom:16px;border-radius:16px;background:var(--lav);color:var(--vio)}
