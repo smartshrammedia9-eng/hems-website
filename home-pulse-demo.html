@@ -35,11 +35,11 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   #home::after {
-    animation: logoPulse 10s ease-in-out infinite;
+    animation: logoZoomIn 4s ease-out;
   }
-  @keyframes logoPulse {
-    0%,100% { transform:translate(-50%,-50%) scale(.91); opacity:.075 }
-    50% { transform:translate(-50%,-50%) scale(1.09); opacity:.155 }
+  @keyframes logoZoomIn {
+    from { transform:translate(-50%,-50%) scale(.8) }
+    to { transform:translate(-50%,-50%) scale(1) }
   }
 }
 </style>
