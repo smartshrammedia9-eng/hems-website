@@ -24,6 +24,14 @@
     object-fit: contain;
     object-position: center;
   }
+  .photo-arrow {
+    position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;
+    display:grid;place-items:center;border:0;border-radius:50%;cursor:pointer;
+    background:#fff;color:var(--vio);box-shadow:0 2px 12px #0004;
+  }
+  .photo-arrow:hover {background:var(--vio);color:white}
+  .photo-arrow.prev {left:12px}
+  .photo-arrow.next {right:12px}
 </style>
 </head>
 <body>
@@ -131,8 +139,10 @@
   <div class="wrap footer-bottom"><p>© 2026 Horizon Environment and Mineral Solutions. All rights reserved. | <strong>Developed by Smart Shram Media</strong></p></div>
 </footer>
 
-<dialog id="lightbox" aria-label="Image preview"><button type="button" class="x" data-close aria-label="Close">&times;</button><img alt=""></dialog>
+<dialog id="lightbox" aria-label="Image preview"><button type="button" class="x" data-close aria-label="Close">&times;</button><img alt="">  <button type="button" class="photo-arrow prev" aria-label="Previous photo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="photo-arrow next" aria-label="Next photo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
 <script src='js/main.js'></script>
-<script src='js/gallery.js'></script>
+<script src='js/gallery.js?v=2'></script>
 </body>
 </html>
