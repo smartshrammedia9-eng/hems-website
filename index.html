@@ -41,6 +41,21 @@
     to { transform:translate(-50%,-50%) scale(1) }
   }
 }
+#infrastructure .sticky-img {
+  overflow: hidden;
+  border-radius: var(--r);
+  box-shadow: 24px 24px 0 var(--lav);
+}
+#infrastructure .sticky-img img {
+  box-shadow: none;
+  border-radius: 0;
+  object-position: left 55%;
+  transform-origin: left 55%;
+  transform: scale(1.5);
+}
+@media (max-width:640px) {
+  #infrastructure .sticky-img { box-shadow: 12px 12px 0 var(--lav); }
+}
 </style>
 </head>
 <body>
@@ -128,7 +143,7 @@
 <!-- INFRASTRUCTURE -->
 <section class="sec" id="infrastructure" aria-labelledby="inf-h">
   <div class="wrap split rev">
-    <div class="sticky-img"><img src="assets/lab-infrastructure.jpg" alt="HEMS laboratory workbench with glassware, reagent shelves and burette stands" width="600" height="510" style="object-position:50% 62%" loading="lazy"></div>
+    <div class="sticky-img"><img src="assets/lab-infrastructure.jpg" alt="HEMS laboratory workbench with glassware, reagent shelves and burette stands" width="600" height="510" loading="lazy"></div>
     <div>
       <h2 id="inf-h">The modern Infrastructure</h2>
       <div class="prose">
