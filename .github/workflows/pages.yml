@@ -25,10 +25,18 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Build clean URLs
+        run: node scripts/build-site.cjs
+      - name: Package Hostinger files
+        run: cd dist && zip -qr ../HEMS-Hostinger.zip .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Hostinger
+          path: HEMS-Hostinger.zip
       - name: Upload the website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: dist
       - name: Deploy the website
         id: deployment
         uses: actions/deploy-pages@v4
