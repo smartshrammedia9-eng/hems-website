@@ -38,9 +38,13 @@ for (const [id,source] of routes) {
     '<a class="overview'+(id==='services'?' active':'')+'" href="'+prefix+'services/">Services</a>$1')
     .replace('class="sub-btn"', 'class="sub-btn" aria-label="Toggle services menu"')
     .replace('</head>', '<style>#nav .overview{width:auto;padding-right:4px}#nav .sub-btn{width:auto;padding-left:4px} @media(max-width:1080px){#nav .overview{width:calc(100% - 50px)}#nav .sub-btn{width:50px;justify-content:center}}</style>\n</head>');
+  // Clean old bookmarks even on hosts that ignore .htaccess.
+  html = html.replace('</head>', '<script>\n'+
+    'if(location.protocol.startsWith("http") && (location.pathname.endsWith("/index.html") || location.hash==="#home")) {\n'+
+    '  history.replaceState(history.state,"",new URL("./",location.href).pathname+location.search+(location.hash==="#home"?"":location.hash));\n'+
+    '}\n</script>\n</head>');
   if (!id) html = html.replace('href="./">Home</a>', 'href="./" class="active">Home</a>')
     .replace('</head>', '<script>\n'+
-      'if(location.hash==="#home") history.replaceState(history.state,"",location.pathname+location.search);\n'+
       'if(["#services","#contact","#about","#gallery"].includes(location.hash)) location.replace("./"+location.hash.slice(1)+"/"+location.search);\n'+
       '</script>\n</head>');
   if (id.endsWith('-analysis')) html = html.replace('</body>',
